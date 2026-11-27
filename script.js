@@ -1,5 +1,5 @@
 // ZAFNIRA storefront settings — update these sample prices and email before publishing.
-const ORDER_EMAIL = "zafnira@outlook.com"; // Replace with the email address where you want to receive orders.
+const ORDER_EMAIL = "email@example.com"; // Replace with the email address where you want to receive orders.
 const WHATSAPP_NUMBER = "919795581169"; // ZAFNIRA order WhatsApp number, country code included.
 const FREE_OFFER_GRAMS = 100; // Offer: one additional 100g free with each 1kg pack.
 
@@ -192,7 +192,7 @@ document.getElementById("orderForm").addEventListener("submit",e=>{
   }else{
     const mailto=`mailto:${encodeURIComponent(ORDER_EMAIL)}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
     window.location.href=mailto;
-    if(ORDER_EMAIL==="your-email@example.com")toast("Add your actual email in script.js to receive email orders.");
+    if(ORDER_EMAIL==="your-zafnira@outlook.com")toast("Add your actual email in script.js to receive email orders.");
   }
 });
 document.getElementById("year").textContent=new Date().getFullYear();
